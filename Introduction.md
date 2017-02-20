@@ -57,7 +57,7 @@ most interactions with CouchDB are JSON-oriented.
 ## Documents vs Tables
 
 The traditional SQL setup is centered on storing data in relational table structures with atomic
-rows and columns. CouchDB is a noSQL database built on the availability of revision-based documents
+rows and columns. CouchDB is a NoSQL database built on the availability of revision-based documents
 which are, fundamentally, JSON implementations.
 
 ### Sample CouchDB document structure
