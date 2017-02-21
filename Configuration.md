@@ -59,6 +59,24 @@ $db->authDbInsert('<your_username>', '<your_password>', 'user', [<roles>]);
 print_r($db->getUserDetails('<your_username>', '<your_password>'));
 ```
 
+## fauxton-client password generation tool
+
+Consider using the QueryBuilder password generator tool to create a somewhat secure 
+password from a relatively insecure hint. It can be done like this:
+
+```php
+use Chemem\Fauxton\DatabaseActions;
+use Chemem\Fauxton\QueryBuilder;
+
+$db = new DatabaseActions;
+$qBuilder = new QueryBuilder;
+$password = $qBuilder->generatePassword(8, '123pass');
+print_r($db->cookieCreateUser('<your_username>', $password));
+```
+
+An 8 character long string will be generated and used. This technique can persist since it returns
+the same password for each hint.
+
 ## Resources
 
 - [The fauxton-client examples](https://www.github.com/ace411/fauxton-client/tree/master/tests)
