@@ -1,1 +1,11 @@
-Welcome to the fauxton-client wiki!
+# Fauxton Client Documentation Contents
+
+- **Introduction**
+
+- **MVCC and Couch's revision system**
+
+- **Endpoints Supported**
+
+- **Configuration**
+
+- **Method explanations**
