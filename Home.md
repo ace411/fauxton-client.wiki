@@ -8,4 +8,4 @@
 
 - [**Configuration**](https://github.com/ace411/fauxton-client/wiki/Configuration)
 
-- **Method explanations**
+- **Fauxton methods**
